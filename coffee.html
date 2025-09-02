@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks</title>
+    <link rel="stylesheet" href="coffee.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+</head>
+<body>
+    <header>
+        <figure class="logo">
+            <img src="coffee/logo.png" alt="">
+        </figure>
+        <nav class="main-nav">
+            <ul>
+                <li>Coffee</li>
+                <li>Menu</li>
+                <li>About</li>
+            </ul>
+        </nav>
+        <shopping class="shopping">
+            
+            <!-- <img src="coffee/shoppingcart-white.svg" alt=""> -->
+            <img src="coffee/shoppingcart.svg" class="svg-color" alt="">
+            <span>0</span>
+        </shopping>
+    </header>
+    <main>
+        <section class="carousel next">
+            <div class="list">
+                <article class="item other_1">
+
+                    <div class="main-content" style="background-color: #6c9240;">
+                        <div class="content" style="background-color: #7eb63d;">
+                            <h2>Matcha Latte,a New Product</h2>
+                            <p class="price">$20</p>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum facere soluta fuga. Eligendi velit ut unde veritatis ipsum reprehenderit quam veniam laboriosam tenetur suscipit enim consectetur consequatur voluptatem, doloribus deleniti.</p>
+                            <button class="cart" id="cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <figure class="image">
+                         <img src="coffee/image1.png" alt="">
+                         <figcaption>Matcha Latte,a New Product<br>
+                            <div class="mob"><button>Cart</button></div>
+
+                         </figcaption>
+                    </figure>
+
+                </article>
+                <article class="item active">
+
+                    <div class="main-content" style="background-color: #895129;">
+                        <div class="content" style='background-color: #88491c;' >
+                            <h2>Caffe Latte,a New Product</h2>
+                            <p class="price">$20</p>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum facere soluta fuga. Eligendi velit ut unde veritatis ipsum reprehenderit quam veniam laboriosam tenetur suscipit enim consectetur consequatur voluptatem, doloribus deleniti.</p>
+                            <button class="cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <figure class="image">
+                         <img src="coffee/image2.png" alt="">
+                         <figcaption>Caffe Latte,a New Product <br>
+                            <div class="mob"><button>Cart</button></div>
+                         </figcaption>
+                    </figure>
+
+                </article>
+                <article class="item other_2">
+
+                    <div class="main-content" style="background-color: #fea0b9;">
+                        <div class="content" style="background-color: #ffc1cc;" >
+                            <h2>Strawberry Latte,a New Product</h2>
+                            <p class="price">$20</p>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum facere soluta fuga. Eligendi velit ut unde veritatis ipsum reprehenderit quam veniam laboriosam tenetur suscipit enim consectetur consequatur voluptatem, doloribus deleniti.</p>
+                            <button class="cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <figure class="image">
+                         <img src="coffee/image3.png" alt="">
+                         <figcaption>Strawberry Latte,a New Product<br>
+                            <div class="mob"><button>Cart</button></div>
+
+                         </figcaption>
+                    </figure>
+
+                </article>
+                <article class="item">
+
+                    <div class="main-content" style="background-color: pink;">
+                        <div class="content" style="background-color: #ff69b4;" >
+                            <h2>Unicorn Latte,a New Product</h2>
+                            <p class="price">$20</p>
+                            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum facere soluta fuga. Eligendi velit ut unde veritatis ipsum reprehenderit quam veniam laboriosam tenetur suscipit enim consectetur consequatur voluptatem, doloribus deleniti.</p>
+                            <button class="cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <figure class="image">
+                         <img src="coffee/image4.png" alt="">
+                         <figcaption>Unicorn Latte,a New Product<br>
+                            <div class="mob"><button>Cart</button></div>
+                         </figcaption>
+                    </figure>
+
+                </article>
+
+            </div>
+            <div class="arrows">
+                <!-- buttons -->
+                <button id="prev"><</button>
+                <button id="next">></button>
+            </div>
+        </section>
+        <about class="about">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem totam sunt, molestiae, mollitia recusandae doloribus dolorum eius eaque earum odit, excepturi tempore soluta dolorem! Quae nesciunt expedita magnam aut molestias?Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi similique porro, aperiam corrupti adipisci quo. Error perspiciatis ad consequatur nam quos, vel molestiae obcaecati exercitationem, quo aliquam esse, amet nulla!</about>
+        <menu class="menu">
+            <div class="menuimg"><img src="coffee/image1.png" alt=""></div>
+            <div class="menuimg"><img src="coffee/image2.png" alt=""></div>
+            <div class="menuimg"><img src="coffee/image3.png" alt=""></div>
+            <div class="menuimg"><img src="coffee/image4.png" alt=""></div>
+        </menu>
+        <coffee class="coffee">
+            <label>
+                <input type="radio" id="matcha" name="latte">  Matcha Latte
+            </label>
+            <label>
+                <input type="radio" id="caffe" name="latte">  Caffe Latte
+            </label>
+            <label>
+                <input type="radio" id="strawberry" name="latte">  Strawberry Latte
+            </label>
+            <label>
+                <input type="radio" id="unicorn" name="latte">  Unicorn Latte
+            </label>
+            <label>
+                <button id="search">Search</button>
+            </label>
+        </coffee>
+    </main>
+
+    <script src="coffee.js"></script>
+</body>
+</html>
